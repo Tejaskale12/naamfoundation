@@ -1,0 +1,50 @@
+# ---------- PRIVATE: never upload these ----------
+# Passwords and secret keys. Only the .env.example files (no real values) are uploaded.
+.env
+.env.*
+!.env.example
+
+# The key that signs the Android app, and any other key or certificate
+android/signing/
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Photos of deliveries and beneficiaries
+uploads/
+uploads-*/
+
+# Copies of the database, and Excel lists with people's details
+*.dump
+*.backup
+*.sql.gz
+*.bak
+*.csv
+*.xls
+*.xlsx
+
+# Old copies of the project (they can hold a copy of the data)
+backup-*/
+
+# ---------- NOT NEEDED: made again on every computer ----------
+# npm install
+node_modules/
+# npm run build
+dist/
+# node android/build.mjs
+*.apk
+*.idsig
+
+# Logs, editor and system files
+*.log
+.cache/
+.vite/
+coverage/
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
